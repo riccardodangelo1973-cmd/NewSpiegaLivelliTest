@@ -1,0 +1,6 @@
+{
+  "name": "SpiegaLivelli",
+  "description": "Un assistente didattico per la scuola superiore italiana che spiega qualsiasi concetto calibrando il linguaggio su tre livelli (Biennio, Triennio, Maturità).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
